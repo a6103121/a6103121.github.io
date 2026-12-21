@@ -111,7 +111,7 @@
     "status": "Published",
     "highlight": false,
     "description": "Survey of diffusion modeling methods and their applications in computer vision.",
-    "image": "",
+    "image": "images/survey.png",
     "paper_url": "https://doi.org/10.11992/tis.202312041",
     "code_url": "",
     "project_url": "",
