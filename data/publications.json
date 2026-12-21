@@ -79,7 +79,13 @@
     "id": "p04",
     "title": "Less is More: Cleaning Modalities for Balanced Multimodal Learning",
     "title_zh": "",
-    "authors": [],
+    "authors": [
+      "Siqi Lu",
+      "Yongbin Zheng",
+      "Wanying Xu",
+      "Jianhang Yao",
+      "Peng Sun"
+    ],
     "venue": "IEEE Transactions on Multimedia",
     "year": 2026,
     "method": "CMB",
