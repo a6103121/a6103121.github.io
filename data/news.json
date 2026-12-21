@@ -1,0 +1,17 @@
+[
+  {
+    "date": "Dec 2026",
+    "text": "Our work on counterfactual dual reallocation (CDR) was accepted to AAAI 2027.",
+    "url": "https://arxiv.org/abs/2612.05437"
+  },
+  {
+    "date": "2026",
+    "text": "Our work on training-free hallucination mitigation (FLASH) was published at ICML 2026.",
+    "url": "https://proceedings.mlr.press/v306/lu26ae.html"
+  },
+  {
+    "date": "2026",
+    "text": "Our work on robust multimodal learning (MWAM) was published at ICLR 2026.",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4120500f6a15240d29a68014b6fa8f8a-Abstract-Conference.html"
+  }
+]

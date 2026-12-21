@@ -1,0 +1,74 @@
+{
+  "name": "Siqi Lu",
+  "name_zh": "路斯棋",
+  "initials": "SL",
+  "role": "Ph.D. Student",
+  "affiliation": "National University of Defense Technology",
+  "photo": "",
+  "photo_caption": "Multimodal Learning · Vision-Language Models",
+  "bio": "I am a Ph.D. student interested in the learning dynamics and reliability of multimodal intelligence. My research explores how heterogeneous modalities compete and cooperate during optimization, how vision-language models use visual evidence, and how post-training can improve the reliability of large models.",
+  "email": "lusiqi9803@163.com",
+  "github": "https://github.com/a6103121",
+  "scholar": "https://scholar.google.com/citations?user=aZ1fRzsAAAAJ&hl=en",
+  "cv": "",
+  "orcid": "",
+  "total_publications": 15,
+  "contact_text": "I welcome discussions and collaborations on multimodal learning, reliable generation, and large-model post-training.",
+  "research_interests": [
+    {
+      "title": "Multimodal Learning Dynamics",
+      "description": "Modality competition, complementary information, counterfactual learning, and balanced optimization across heterogeneous inputs."
+    },
+    {
+      "title": "Reliable Vision-Language Models",
+      "description": "Visual grounding, hallucination mitigation, spectral analysis, and efficient interventions in multimodal generation."
+    },
+    {
+      "title": "Large Model Post-training",
+      "description": "Preference optimization, reinforcement learning with verifiable rewards, and the dynamics of skill acquisition."
+    }
+  ],
+  "current_research": [
+    {
+      "title": "Multimodal evidence and optimization",
+      "description": "Investigating how modality-specific information is transmitted and allocated across the training and decision stages."
+    },
+    {
+      "title": "Post-training and skill dynamics",
+      "description": "Exploring preference learning and reinforcement learning to understand and improve the learning behavior of large language and vision-language models."
+    }
+  ],
+  "education": [
+    {
+      "period": "2024.09 – 2028.06 (expected)",
+      "institution": "National University of Defense Technology",
+      "degree": "Ph.D. in Control Science and Engineering",
+      "detail": ""
+    },
+    {
+      "period": "2025.08 – 2026.01",
+      "institution": "Northwestern Polytechnical University",
+      "degree": "Visiting Student · Computer Science and Technology",
+      "detail": ""
+    },
+    {
+      "period": "2021.09 – 2024.06",
+      "institution": "Harbin Engineering University",
+      "degree": "Master’s in Control Science and Engineering",
+      "detail": ""
+    },
+    {
+      "period": "2016.09 – 2020.06",
+      "institution": "Northeast Electric Power University",
+      "degree": "Bachelor’s in Electronic Information Science and Technology",
+      "detail": ""
+    }
+  ],
+  "honors": [
+    {
+      "year": "2023",
+      "title": "National Scholarship for Master’s Students"
+    }
+  ],
+  "copyright_year": 2026
+}
