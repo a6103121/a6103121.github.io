@@ -233,27 +233,6 @@
     "doi": "10.13700/j.bh.1001-5965.2022.1003"
   },
   {
-    "id": "p11",
-    "title": "Dual discriminator residual generation adversarial network with multiscale feature fusion",
-    "authors": [
-      "Fengxu Guan",
-      "Siqi Lu",
-      "Yan Zheng"
-    ],
-    "venue": "CAAI Transactions on Intelligent Systems",
-    "year": 2023,
-    "method": "",
-    "category": "Others",
-    "status": "Published",
-    "highlight": false,
-    "description": "",
-    "image": "",
-    "paper_url": "https://doi.org/10.11992/tis.202207005",
-    "code_url": "",
-    "project_url": "",
-    "doi": "10.11992/tis.202207005"
-  },
-  {
     "id": "p12",
     "title": "VK-Det: Visual Knowledge Guided Prototype Learning for Open-Vocabulary Aerial Object Detection",
     "title_zh": "",
