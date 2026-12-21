@@ -67,10 +67,23 @@ function renderProfile(p) {
   sectionVisibility("honors",honors.length);
   sectionVisibility("contact",has(p.contact_text)||has(p.email));
 }
+// Publications are grouped by category. The order here is the order on the page.
+const PUBLICATION_CATEGORIES = [
+  ["Multimodal Learning", ["multimodal learning", "多模态学习"]],
+  ["Embodied Intelligence", ["embodied intelligence", "embodied ai", "具身智能"]],
+  ["Multimodal Understanding", ["multimodal understanding", "vision-language models", "vision language models", "多模态理解", "视觉语言模型"]],
+  ["Image Processing", ["image processing", "computer vision", "图像处理", "计算机视觉"]],
+  ["Other", ["other", "others", "其他"]]
+];
+function publicationCategory(value) {
+  const normalized=String(value||"").trim().toLowerCase().replace(/\s+/g," ");
+  return PUBLICATION_CATEGORIES.find(([,aliases])=>aliases.includes(normalized))?.[0] || "Other";
+}
 function renderPapers(papers, profile){
   const filled=papers.filter(p=>has(p.title));
-  const featured=filled.filter(p=>p.highlight===true);
-  const others=filled.filter(p=>p.highlight!==true).sort((a,b)=>(b.year||0)-(a.year||0));
+  const groups=new Map(PUBLICATION_CATEGORIES.map(([name])=>[name,[]]));
+  for (const paper of filled) groups.get(publicationCategory(paper.category)).push(paper);
+  const newestFirst=(a,b)=>(Number(b.year)||0)-(Number(a.year)||0);
   function renderGroup(items,id,label){
     const container=$(id);
     if (items.length && label) container.append(node("h3","publication-group-label",label));
@@ -93,8 +106,9 @@ function renderPapers(papers, profile){
       item.append(body);container.append(item);
     }
   }
-  renderGroup(featured,"selected-papers","Selected Publications");
-  renderGroup(others,"other-papers",featured.length?"Other Publications":"");
+  for (const [name,items] of groups) {
+    if(items.length) renderGroup(items.sort(newestFirst),"selected-papers",name);
+  }
   sectionVisibility("publications",filled.length);
 }
 function renderNews(news){
