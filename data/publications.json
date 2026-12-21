@@ -458,4 +458,81 @@
     "project_url": "",
     "doi": ""
   }
+    {
+    "id": "p20",
+    "title": "Rethinking Scale in CLIP: A Geometric Debiasing Compass for Dense Prediction",
+    "title_zh": "",
+    "authors": [
+      "Jianhang Yao",
+      "Yongbin Zheng",
+      "Siqi Lu",
+      "Wanying Xu",
+      "Yaochao Wang",
+      "Jiansong Yang",
+      "Di Zhu"
+    ],
+    "venue": "Under Review",
+    "year": 2027,
+    "method": "",
+    "category": "Multimodal Understanding",
+    "status": "Under Review",
+    "highlight": false,
+    "description": "",
+    "image": "",
+    "paper_url": "",
+    "code_url": "",
+    "project_url": "",
+    "doi": ""
+  },
+  {
+    "id": "p21",
+    "title": "OPDX: Optimal Teacher Selection for Multi-Domain On-Policy Distillation",
+    "title_zh": "",
+    "authors": [
+      "Jianhang Yao",
+      "Yongbin Zheng",
+      "Ding Zou",
+      "Siqi Lu",
+      "Wanying Xu",
+      "Zhiguo Yang",
+      "Sen Zhao",
+      "Xiao Long"
+    ],
+    "venue": "Under Review",
+    "year": 2027,
+    "method": "OPDX",
+    "category": "Multimodal Learning",
+    "status": "Under Review",
+    "highlight": false,
+    "description": "",
+    "image": "",
+    "paper_url": "",
+    "code_url": "",
+    "project_url": "",
+    "doi": ""
+  },
+  {
+    "id": "p22",
+    "title": "LocalCLIP: Fine-Tuning CLIP for Dense Prediction by Taming Bias Propagation",
+    "title_zh": "",
+    "authors": [
+      "Jianhang Yao",
+      "Wei Suo",
+      "Yongbin Zheng",
+      "Siqi Lu",
+      "Wanying Xu"
+    ],
+    "venue": "Under Review",
+    "year": 2027,
+    "method": "LocalCLIP",
+    "category": "Multimodal Understanding",
+    "status": "Under Review",
+    "highlight": false,
+    "description": "",
+    "image": "",
+    "paper_url": "",
+    "code_url": "",
+    "project_url": "",
+    "doi": ""
+  }
 ]
