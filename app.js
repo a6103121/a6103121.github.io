@@ -69,11 +69,23 @@ function renderProfile(p) {
 }
 // Publications are grouped by category. The order here is the order on the page.
 const PUBLICATION_CATEGORIES = [
-  ["Multimodal Learning", ["multimodal learning", "多模态学习"]],
-  ["Embodied Intelligence", ["embodied intelligence", "embodied ai", "具身智能"]],
-  ["Multimodal Understanding", ["multimodal understanding", "vision-language models", "vision language models", "多模态理解", "视觉语言模型"]],
-  ["Image Processing", ["image processing", "computer vision", "图像处理", "计算机视觉"]],
-  ["Other", ["other", "others", "其他"]]
+  ["Multimodal Learning", [
+    "multimodal learning", "多模态学习"
+  ]],
+  ["Multimodal Understanding", [
+    "multimodal understanding", "vision-language models",
+    "vision language models", "多模态理解", "视觉语言模型"
+  ]],
+  ["Embodied Intelligence", [
+    "embodied intelligence", "embodied ai", "具身智能"
+  ]],
+  ["Image Processing", [
+    "image processing", "computer vision",
+    "图像处理", "计算机视觉"
+  ]],
+  ["Other", [
+    "other", "others", "其他"
+  ]]
 ];
 function publicationCategory(value) {
   const normalized=String(value||"").trim().toLowerCase().replace(/\s+/g," ");
