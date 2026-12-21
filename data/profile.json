@@ -5,14 +5,16 @@
   "affiliation": "National University of Defense Technology",
   "photo": "images/profile.jpg",
   "photo_caption": "Multimodal Learning · Vision-Language Models",
-  "bio": "I am a Ph.D. student interested in the learning dynamics and reliability of multimodal intelligence. My research explores how heterogeneous modalities compete and cooperate during optimization, how vision-language models use visual evidence, and how post-training can improve the reliability of large models.",
+  "bio": "Hi, I’m Siqi Lu. I’m currently pursuing my Ph.D. at the National University of Defense Technology. My advisor is Prof. Yongbin Zheng and Prof. Wanying Xu. 
+  My research interests include multimodal learning, multimodal understanding, large vision-language models, and image processing. 
+  Prior to this, I earned my master’s degree from Harbin Engineering University and my bachelor’s degree from Northeast Electric Power University.",
   "email": "lusiqi9803@163.com",
   "github": "https://github.com/a6103121",
   "scholar": "https://scholar.google.com/citations?user=aZ1fRzsAAAAJ&hl=en",
   "cv": "",
   "orcid": "",
   "total_publications": 21,
-  "contact_text": "I welcome discussions and collaborations on multimodal learning, reliable generation, and large-model post-training.",
+  "contact_text": "I welcome discussions and collaborations on multimodal learning, multimodal understanding, LLMs, and LVLMs.",
   "research_interests": [
     {
       "title": "Multimodal Learning Dynamics",
