@@ -46,7 +46,7 @@
     "description": "A training-free, contrastive-decoding-free approach to improving visual information flow in large vision-language models.",
     "image": "images/flash.png",
     "paper_url": "https://proceedings.mlr.press/v306/lu26ae.html",
-    "code_url": "",
+    "code_url": "https://github.com/a6103121/FLASH",
     "project_url": "",
     "doi": ""
   },
@@ -89,14 +89,13 @@
     "description": "Information bottleneck and complementarity regularization for balanced multimodal learning.",
     "image": "images/CMB.png",
     "paper_url": "",
-    "code_url": "",
+    "code_url": "https://github.com/a6103121/CMB",
     "project_url": "",
     "doi": ""
   },
   {
     "id": "p05",
     "title": "Research status of diffusion models in computer vision",
-    "title_zh": "扩散模型在计算机视觉领域的研究现状",
     "authors": [
       "Fengxu Guan",
       "Hanyu Zhang",
